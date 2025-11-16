@@ -180,6 +180,8 @@ GEM
       prettyprint
     prettyprint (0.2.0)
     prism (1.6.0)
+    prometheus-client (4.2.5)
+      base64
     psych (5.2.6)
       date
       stringio
@@ -325,6 +327,7 @@ DEPENDENCIES
   debug
   kamal
   pg (~> 1.1)
+  prometheus-client
   puma (>= 5.0)
   rails (~> 8.0.4)
   rubocop-rails-omakase
